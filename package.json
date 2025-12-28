@@ -25,6 +25,7 @@
   "cds": {
     "requires": {
       "[development]": {
+        "db": "hana",
         "auth": {
           "kind": "mocked",
           "users": {
